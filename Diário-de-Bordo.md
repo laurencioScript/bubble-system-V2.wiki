@@ -1,18 +1,8 @@
-18/08
-- Criado o service user somente com a rota de login
-- Adicionado a variável de ambiente do back end
-- Foi alterado o lugar da unidade antes tinha uma pagina somente para Unidades foi adicionada em propriedades
+24/08 a 25/08 
+- Melhora visual na tela de propriedades
+- Comecei dia 24/08 mas acabei terminando 25/08
+- Design de filtro, tabela , colunas e posicionamento fixo na paginação
 
-20/08
-- Adicionei uma validação no formulário de login
-- Conectei o formulário de login ao back end agora é possível fazer login 
-
-
-22/08
-- Arrumei uma interação errada no formulário de login (bug)
-- Conectei a tela de propriedades ao back-end
-- Agora é possível criar, editar, visualizar e deletar cores, unidades, defeitos e características
-- tive que configurar o router do netlify foi um bom desafio
 
 23/08
 - Arrumei bugs
@@ -20,3 +10,19 @@
 - desabilitar o autocomplete na hora de cadastrar uma propriedade
 - Alterei o placeholder do filtro
 - Impedi que fosse possível cadastrar a mesma propriedade 2x
+
+22/08
+- Arrumei uma interação errada no formulário de login (bug)
+- Conectei a tela de propriedades ao back-end
+- Agora é possível criar, editar, visualizar e deletar cores, unidades, defeitos e características
+- tive que configurar o router do netlify foi um bom desafio
+
+
+20/08
+- Adicionei uma validação no formulário de login
+- Conectei o formulário de login ao back end agora é possível fazer login 
+
+18/08
+- Criado o service user somente com a rota de login
+- Adicionado a variável de ambiente do back end
+- Foi alterado o lugar da unidade antes tinha uma pagina somente para Unidades foi adicionada em propriedades
