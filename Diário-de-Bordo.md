@@ -1,3 +1,6 @@
+26/08
+- Levantamento da estrutura visual da tela de PEÇAS
+
 24/08 a 25/08 
 - Melhora visual na tela de propriedades
 - Comecei dia 24/08 mas acabei terminando 25/08
