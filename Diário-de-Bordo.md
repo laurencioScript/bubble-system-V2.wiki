@@ -1,5 +1,7 @@
 26/08
 - Levantamento da estrutura visual da tela de PEÇAS
+- Correção de bugs em propriedades na hora de editar e filtrar
+- Criado a camada de serviço de PEÇAS e a modal 
 
 24/08 a 25/08 
 - Melhora visual na tela de propriedades
