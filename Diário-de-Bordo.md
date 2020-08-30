@@ -1,3 +1,7 @@
+30/08
+- Desenvolvido a parte funcional da tela de peças agora podemos Criar, Editar, Visualizar e Deletar
+- Filtrar e Paginar
+
 26/08
 - Levantamento da estrutura visual da tela de PEÇAS
 - Correção de bugs em propriedades na hora de editar e filtrar
