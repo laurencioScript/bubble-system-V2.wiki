@@ -1,3 +1,8 @@
+01/09
+- Adicionado a função de reajustar o valor da peça
+- Criado validação caso o nome da peça tenha 30 caracteres
+- Formatado o valor unitário da peça 
+
 30/08
 - Desenvolvido a parte funcional da tela de peças agora podemos Criar, Editar, Visualizar e Deletar
 - Filtrar e Paginar
