@@ -1,3 +1,6 @@
+02/09
+- Criado um auth guard para proteger as rotas
+
 01/09
 - Adicionado a função de reajustar o valor da peça
 - Criado validação caso o nome da peça tenha 30 caracteres
