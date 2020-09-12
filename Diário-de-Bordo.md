@@ -1,3 +1,9 @@
+09/09
+- Adicionado as mascaras aos input e outros detalhes
+
+07/09
+- Foi criado grande parte do visual da tela de clientes
+
 02/09
 - Criado um auth guard para proteger as rotas
 
