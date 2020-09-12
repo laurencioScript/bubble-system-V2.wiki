@@ -1,3 +1,6 @@
+11/09
+- Feita as devidas correções nos campos obrigatórios no back end
+
 10/09
 - Adicionado as mascaras aos input e outros detalhes
 
