@@ -2,6 +2,7 @@
 - Adicionado a mascara de telefone/celular
 - Adicionado o filtro
 - Adicionado o color picker
+- Terminado a tela de clientes
 
 11/09
 - Feita as devidas correções nos campos obrigatórios no back end
