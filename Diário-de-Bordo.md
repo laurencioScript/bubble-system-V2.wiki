@@ -1,3 +1,8 @@
+16/09
+- Adicionado a mascara de telefone/celular
+- Adicionado o filtro
+- Adicionado o color picker
+
 11/09
 - Feita as devidas correções nos campos obrigatórios no back end
 
