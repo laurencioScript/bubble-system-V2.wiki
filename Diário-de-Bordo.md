@@ -1,3 +1,6 @@
+17/09
+- Criado a tela de perfil do usuario
+
 16/09
 - Adicionado a mascara de telefone/celular
 - Adicionado o filtro
