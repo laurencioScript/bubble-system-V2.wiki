@@ -1,8 +1,8 @@
 18/09
-- Criado a tela de perfil do usuario
+- Criado a tela de vendas (estrutura básica)
 
 17/09
-- Criado a tela de perfil do usuario
+- Criado a tela de perfil do usuário
 
 16/09
 - Adicionado a mascara de telefone/celular
