@@ -1,3 +1,6 @@
+18/09
+- Criado a tela de perfil do usuario
+
 17/09
 - Criado a tela de perfil do usuario
 
