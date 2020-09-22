@@ -1,5 +1,11 @@
+21/09
+- Criado os componentes de cliente e peças para criar uma venda
+
+20/09
+- Criado os steeps e a estrutura da tela de criar vendas
+
 18/09
-- Criado a tela de vendas (estrutura básica)
+- Criado a tela de vendas geral (estrutura básica)
 
 17/09
 - Criado a tela de perfil do usuário
