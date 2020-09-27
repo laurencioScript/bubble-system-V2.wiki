@@ -1,3 +1,7 @@
+26/09
+- Ajudei o lucas a fazer o PR da parte dele pro repositorio principal
+- Criei a estrutura básica da parte de agendamento e pagamento quando esta criando uma venda
+
 21/09
 - Criado os componentes de cliente e peças para criar uma venda
 
